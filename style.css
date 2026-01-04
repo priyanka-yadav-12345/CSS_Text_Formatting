@@ -1,0 +1,16 @@
+#box{
+    width:400px;
+    padding:25px;
+    border:2px solid black;
+    font-family:Arial, Helvetica, sans-serif;
+    /*text-align:right;*/
+    text-align:center;
+   */* text-align:justify;*/
+   /* text-align-last:right;*/
+  /* text-align-last:center;*/
+   /* text-align-last:start;*/
+   text-align-last:auto;
+   text-transform:capitalize;
+   text-indent:100px;
+   word-spacing:50px;
+}
